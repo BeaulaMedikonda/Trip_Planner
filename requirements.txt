@@ -1,0 +1,11 @@
+crewai==0.86.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic==2.9.2
+litellm==1.52.9
+
+pip install crewai==0.86.0
+pip install python-dotenv>=1.0.0
+pip install requests>=2.31.0
+pip install pydantic==2.9.2
+pip install litellm==1.52.9

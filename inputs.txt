@@ -1,0 +1,9 @@
+{
+    "destination": "Paris",
+    "start_date": "2025-11-01",
+    "end_date": "2025-11-07",
+    "travelers": 2,
+    "budget": 3000,
+    "currency": "USD",
+    "preferences": "Romantic, Museums"
+}
